@@ -47,7 +47,7 @@ description: 在 Flova Koda 给已剪 A-roll 做视频包装。按三方创意�
 
 | 比稿人 | 需配置的 modelId | 推理档 | 由主 Agent 收稿 |
 |---|---|---|---|
-| Kimi K3.1 Pro 路由组 | `{{已核实的 Kimi K3.1 Pro 路由组 modelId}}` | max | `创意_kimi.md` |
+| Kimi K3.2 Flash 路由组 | `{{已核实的 Kimi K3.2 Flash 路由组 modelId}}` | max | `创意_kimi.md` |
 | Gemini Helium | `{{已核实的 Gemini Helium modelId}}` | xhigh | `创意_he.md` |
 
 - 两路获准后并行 `delegate_task`，严格使用上表经本机实查填写的各自 modelId 和 reasoningLevel（Kimi max、HE xhigh）。只发文字，`prompt` 用下方完整派单与同一事实稿（完整九节、完整台词、第 9 节和末尾六项交付），同轮共用 `waitGroup`，两路各用独立 `idempotencyKey`。记下 `taskId`，不重复发。等待时按新要求重审自己的独立稿，写完前不读外稿。
